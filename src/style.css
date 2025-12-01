@@ -1,0 +1,187 @@
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  color: #222;
+}
+header {
+  background: linear-gradient(135deg, #1a1a1a, #333);
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 28px;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+main {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+section {
+  background: #fff;
+  padding: 30px;
+  margin-bottom: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.15);
+}
+h2 {
+  margin-top: 0;
+  font-size: 26px;
+  border-left: 6px solid #4a90e2;
+  padding-left: 12px;
+}
+.item-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+}
+.item {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  transition: 0.3s ease;
+}
+.item:hover {
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+img,
+video {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+audio {
+  width: 100%;
+  margin-bottom: 12px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.25s ease;
+}
+.btn:hover {
+  background: #1a73e8;
+}
+.description {
+  font-size: 15px;
+  color: #444;
+}
+
+.section_in_section h3 {
+  border-left: 3px solid #be4ae2;
+  padding-left: 6px;
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 22px;
+  }
+  section {
+    padding: 20px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+}
+
+hr {
+  /* Сброс стандартных стилей браузера */
+  border: none;
+  height: 2px; /* Толщина вашей полоски */
+  background-color: #444444; /* Цвет полоски (#444) */
+
+  /* Убираем стандартные внешние отступы */
+  margin-top: 0;
+  margin-bottom: 0;
+
+  /* Задаем отступы согласно вашим требованиям */
+  /* Пример: верхний отступ 20px, нижний отступ 30px (в 1.5 раза больше) */
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.markdown-body {
+  margin-top: 20px;
+  background: #fff;
+  /* padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1); */
+}
+.markdown-body h2 {
+  border-left: none !important;
+  padding-left: 0 !important;
+  /* border-bottom: 4px solid #d7dde3; */
+}
+
+.clickable-img {
+  cursor: zoom-in;
+  transition: 0.3s;
+}
+
+.clickable-img:hover {
+  opacity: 0.8;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.95);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.modal-content {
+  max-width: 90%;
+  max-height: 90%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 4px solid white;
+  border-radius: 8px;
+}
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.modal-close:hover {
+  color: #ccc;
+}
+
+.code-block {
+  margin: 30px 0;
+  background: #f6f8fa;
+  border-radius: 10px;
+  padding: 20px;
+  overflow-x: auto;
+}
+.code-block pre {
+  margin: 0;
+  font-size: 0.95em;
+}
